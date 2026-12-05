@@ -33,8 +33,9 @@
 - **英文標記**：復古文藝襯線體（Classic Vintage Serif），獨立書店海報與文藝雜誌氣息。
 
 ### 2.5 主體與角色規則
-- **僅限純物品與靜態場景**（如手沖壺、咖啡杯、盤中甜點、打開的書本、木質桌面、窗邊植物光影）。
-- **禁止出現**：人物、手部、動物、吉祥物或擬人化角色。
+- **預設以純物品與靜態場景為主**（如手沖壺、咖啡杯、盤中甜點、打開的書本、木質桌面、窗邊植物光影）。
+- **動物規則**：**不可主動額外生成動物**；但若使用者提供的參考照片本身即包含動物（例如寵物、店貓等），則允許保留並以相同 Risograph 四色油墨風格轉繪。
+- **禁止出現**：人物、手部、吉祥物或擬人化角色（亦不可額外添加照片中原本沒有的動物）。
 
 ### 2.6 禁忌清單（Negative Constraints）
 - 禁止寫實攝影風格（No photorealism）與 3D 渲染（No 3D render）。
@@ -75,7 +76,7 @@
 Transform the main subject from the provided reference photo into a vintage Japanese Risograph print collector card illustration in 3:4 vertical aspect ratio, printed on warm uncoated ivory paper (#F6F2E9) with subtle paper grain, soft halftone dots, and slight authentic risograph ink misregistration.
 
 SUBJECT FIDELITY & SIMPLIFICATION:
-Faithfully preserve the silhouette, proportions, angle, and recognizable visual details of {MAIN_SUBJECT_FROM_PHOTO} from the reference photo, but completely remove the original photographic background and any clutter. Re-illustrate the subject cleanly as a minimalist Risograph still-life illustration centered on the warm ivory paper with generous breathing room and soft dappled afternoon sunlight. Strictly NO photorealism, NO people, NO hands, NO animals, NO mascots.
+Faithfully preserve the silhouette, proportions, angle, and recognizable visual details of {MAIN_SUBJECT_FROM_PHOTO} from the reference photo, but completely remove the original photographic background and any clutter. Re-illustrate the subject cleanly as a minimalist Risograph still-life illustration centered on the warm ivory paper with generous breathing room and soft dappled afternoon sunlight. Strictly NO photorealism, NO people, NO hands, NO extra animals not present in the reference photo, NO mascots.
 
 LAYOUT & FRAME:
 Clean uniform ivory paper margin around all four sides, with a delicate thin double-line deep forest green (#354F3E) vintage rectangular border frame inside (slightly thicker outer line, hairline inner line).

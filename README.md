@@ -4,24 +4,29 @@
 
 ---
 
-## 一、成品展示（3 張不同主題，高度統一風格）
+## 一、成品展示（4 張不同主題，高度統一風格）
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <img src="outputs/card_01_ramen.png" alt="NO.01 RAMEN 豚骨拉麵" width="100%" /><br/>
       <strong>NO.01 · RAMEN｜豚骨拉麵</strong><br/>
       <sub>主題用途：拉麵美食探店紀錄</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <img src="outputs/card_02_lemon_tart.png" alt="NO.02 DESSERT 檸檬塔" width="100%" /><br/>
       <strong>NO.02 · DESSERT｜檸檬塔</strong><br/>
       <sub>主題用途：咖啡廳甜點圖鑑</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <img src="outputs/card_03_kirikane_book.png" alt="NO.03 BOOK 截金" width="100%" /><br/>
       <strong>NO.03 · BOOK｜截金</strong><br/>
       <sub>主題用途：獨立書店選書收藏</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="outputs/card_04_orange_cat.png" alt="NO.04 CAT 橘貓" width="100%" /><br/>
+      <strong>NO.04 · CAT｜橘貓</strong><br/>
+      <sub>主題用途：日常貓咪與寵物紀錄</sub>
     </td>
   </tr>
 </table>
@@ -37,7 +42,8 @@ picture_generate_Agent/
 └── outputs/                         # 最終產出之 3:4 PNG 圖鑑卡成品
     ├── card_01_ramen.png            # NO.01 · RAMEN（豚骨拉麵）
     ├── card_02_lemon_tart.png       # NO.02 · DESSERT（檸檬塔）
-    └── card_03_kirikane_book.png    # NO.03 · BOOK（截金）
+    ├── card_03_kirikane_book.png    # NO.03 · BOOK（截金）
+    └── card_04_orange_cat.png       # NO.04 · CAT（橘貓）
 ```
 
 ---
@@ -52,7 +58,7 @@ picture_generate_Agent/
 | **嚴格四色油墨** | 象牙白紙底 `#F6F2E9`、鼠尾草／深森林綠 `#6E8B74` / `#354F3E`、淺木棕 `#A67B5B`、奶油黃 `#E8C97A` | 限制油墨色數能從源頭避免不同照片原色干擾系列統一感（如將紅布書封轉譯為暖木棕） |
 | **比例與版型** | `3:4` 直式卡片、四邊等距象牙白留白、深森林綠**復古雙細線外框**（外粗內細） | 固定頂部 `NO.XX · CATEGORY`（12%）、中央主插畫（70%）、底部標題區（18%） |
 | **字體系統** | 繁體中文典雅明體（Serif）＋ 英文復古襯線體（Italic / Uppercase Serif） | 兼顧獨立書店文藝氣息，並嚴格限制中文主標 2～6 字以降低錯字率 |
-| **主體規則** | 純物品與靜態場景特寫，去背簡化；禁止人物、手部、動物與吉祥物 | 聚焦實物本身造型輪廓，保持畫面清爽與呼吸感 |
+| **主體規則** | 以純物品與靜態場景為主，去背簡化；不主動額外生成動物（參考照片原有之動物可保留轉繪），禁止人物、手部與吉祥物 | 聚焦實物本身造型輪廓，保持畫面清爽與呼吸感 |
 
 ---
 
