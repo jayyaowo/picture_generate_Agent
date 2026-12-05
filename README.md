@@ -1,4 +1,4 @@
-# 日常探店＆選書圖鑑卡 Agent（Daily Field Guide Risograph Agent）
+# 統一風格圖像生成 Agent （Same Style Picture Genearate Agent）
 
 本專案透過專案指示檔 [`agent.md`](./agent.md)，打造一個專注於「**日系森林系復古 Risograph 孔版印刷**」風格的 AI 圖像生成 Agent。使用者只需上傳日常拍攝的實物照片（美食、甜點、咖啡、書籍等），Agent 便會透過「**先確認文字與轉繪大綱 → 再生成圖片**」的防呆流程，將不同主題與用途的照片去背簡化，轉繪為視覺風格高度一致的 **3:4 直式系列收藏圖鑑卡（PNG）**。
 
